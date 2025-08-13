@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<link rel="stylesheet" href="{% url 'styles' %}">
+    <div class="container">
+        <h1>Access By ID</h1>
+        <input type="text" id="idInput" class="form-control" maxlength="15" pattern="[0-9]*" inputmode="numeric" placeholder="Enter Your ID or Admission Number">
+        <button type="button" class="btn btn-primary mt-2" onclick="searchId()">Search</button>
+        <script>
+            function searchId() {
+            const id = document.getElementById('idInput').value.trim();
+            if (id) {
+                window.location.href = `/search/${encodeURIComponent(id)}/`;
+            }
+            }
+        </script>
+
+    </div>
+{% endblock %}

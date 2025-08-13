@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<link rel="stylesheet" href="{% url 'styles' %}">
+<div style="display: flex; justify-content: center; align-items: center; height: 100px; width: 100%;">
+    <h1> Welcome to E-Authentication System </h1>
+</div>
+<div style="display: flex; justify-content: center; align-items: center; height: 25px; width: 100%;">
+<h2>I'm a </h2>
+</div>
+<div style="display: flex; justify-content: center; align-items: center; height: 100px; width: 100%;">
+    <div class="home_buttons">
+        <a href="{% url 'student' %}"><button class="btn">Student</button></a>
+        <a href="{% url 'faculty' %}"><button class="btn">Faculty</button></a>
+        <a href="{% url 'guest' %}"><button class="btn">Guest</button></a>
+    </div>
+</div>
+{% endblock %}
